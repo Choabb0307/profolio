@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Chen Huang ｜ 黃祐宸 — 互動裝置作品集</title>
+<meta name="description" content="黃祐宸 You Chen Huang 個人作品集：互動裝置、感測系統與遊戲設計">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 環境噪訊層 -->
+<div class="grain"></div>
+
+<!-- 導覽 -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo">YC.H</a>
+  <button class="nav-toggle" id="navToggle" aria-label="開啟選單">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">首頁</a></li>
+    <li><a href="#about">關於我</a></li>
+    <li><a href="#works">作品集</a></li>
+    <li><a href="#inspiration">靈感牆</a></li>
+    <li><a href="#contact">聯絡</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="home">
+  <div class="hero-bg-text" aria-hidden="true">SENSOR</div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span class="status-dot" id="statusDot"></span>
+      PROFOLIO — INTERACTIVE DESIGN ARCHIVE
+    </div>
+    <h1 class="hero-title">
+      <span class="line">YOU CHEN</span>
+      <span class="line indent">HUANG</span>
+    </h1>
+    <div class="hero-sub">
+      <p class="hero-zh">黃祐宸 — 設計系學生，做會偵測、會回應的東西</p>
+      <p class="hero-desc">這學期的觀察、靈感與作品集合。從一台會因為你靠近而顫抖的箱子，到一隻會為了你投幣而跳舞的柴犬——我感興趣的不是「物件」，而是物件被觸發的那一瞬間。</p>
+    </div>
+    <div class="hero-cta">
+      <a href="#works" class="btn-primary">查看作品 →</a>
+      <a href="#about" class="btn-ghost">關於我</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="section-tag">01 / ABOUT</span>
+    <h2 class="section-title">關於我</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-portrait">
+      <div class="portrait-frame">
+        <img src="assets/profile.jpg" alt="黃祐宸 You Chen Huang 大頭照">
+        <div class="portrait-tag">SCHOOL: Shih Chien University</div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <p class="about-text">
+        我是黃祐宸，實踐大學設計系學生。比起把作品做得「精緻」，我更在意它能不能<strong>誠實地回應使用者的動作</strong>——吹一口氣、投一枚硬幣、靠近一步，裝置就該有反應，這個反應才是設計真正在說話的地方。
+      </p>
+      <p class="about-text">
+        這學期的創作大多圍繞著<strong>感測與回饋</strong>：紅外線、光感應、震動馬達、抽水泵浦，是我目前最常打交道的零件。同時也在數位端做第一人稱遊戲關卡設計，思考玩家視角下的空間與節奏。
+      </p>
+
+      <div class="about-meta">
+        <div class="meta-item">
+          <span class="meta-label">DATE OF BIRTH</span>
+          <span class="meta-value">March 07</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">CONTACT</span>
+          <span class="meta-value">s10455143@gmail.com</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">FOCUS</span>
+          <span class="meta-value">互動裝置・感測系統・遊戲設計</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section class="works" id="works">
+  <div class="section-head">
+    <span class="section-tag">02 / WORKS</span>
+    <h2 class="section-title">作品集</h2>
+    <p class="section-note">七件作品，七種觸發條件。每一件都從一個問題開始：「使用者做了什麼，它才會動？」</p>
+  </div>
+
+  <div class="works-list" id="worksList">
+    <!-- work items injected by JS -->
+  </div>
+</section>
+
+<!-- ============ INSPIRATION ============ -->
+<section class="inspiration" id="inspiration">
+  <div class="section-head light">
+    <span class="section-tag">03 / INSPIRATION</span>
+    <h2 class="section-title">靈感牆</h2>
+    <p class="section-note">收集這學期讓我停下來多看一眼的東西——材質、機構、聲音、互動邏輯。分散收藏在兩個地方，持續更新中。</p>
+  </div>
+  <div class="inspo-grid">
+    <a href="https://www.pinterest.com/" target="_blank" rel="noopener" class="inspo-card-inner">
+      <p class="inspo-label">PINTEREST BOARD</p>
+      <p class="inspo-text">日常隨手收集的視覺參考：材質特寫、機構結構、感測器拆解圖。</p>
+      <span class="btn-ghost light">前往 Pinterest 看板 →</span>
+    </a>
+    <a href="https://www.cosmos.so/" target="_blank" rel="noopener" class="inspo-card-inner">
+      <p class="inspo-label">COSMOS CURATION</p>
+      <p class="inspo-text">比較完整的策展頁面，整理感測機構、互動敘事與聲音設計的參考收藏。</p>
+      <span class="btn-ghost light">前往 Cosmos 策展頁面 →</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="footer-top">
+    <h2 class="footer-title">想聊聊一個<br>會回應的設計？</h2>
+    <a href="mailto:s10455143@gmail.com" class="footer-email">s10455143@gmail.com</a>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-info">
+      <span>黃祐宸 You Chen Huang</span>
+      <span>Shih Chien University</span>
+      <span>0963 771 000</span>
+    </div>
+    <div class="footer-meta">
+      <span id="footerYear"></span>
+      <span class="footer-status"><span class="status-dot small" id="statusDotFooter"></span> Built by hand, no template</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="關閉">✕</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
